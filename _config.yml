@@ -1,0 +1,10 @@
+---
+remote_theme: foursixnine/moonwalk-tokyonight
+plugins:
+  - jekyll-remote-theme
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+title: "Marko Vihoma's homepage"
+description: "Marko Vihoma's personal homepage"
