@@ -6,5 +6,10 @@ plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
 
+theme_config:
+  appearance: auto   # light, dark, auto
+  appearance_toggle: true
+  palette: moon      # current Tokyo Night palette
+
 title: "Marko Vihoma's homepage"
 description: "Marko Vihoma's personal homepage"
